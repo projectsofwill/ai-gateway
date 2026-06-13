@@ -1,0 +1,4 @@
+# Copy to `.dev.vars` for local `wrangler dev`. NEVER commit the real file.
+# In production these are set as Worker secrets (dashboard or `wrangler secret put`).
+ANTHROPIC_API_KEY=sk-ant-...
+CLIENT_TOKEN=choose-a-long-random-string

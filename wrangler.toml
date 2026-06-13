@@ -1,0 +1,16 @@
+# Cloudflare Worker config (only needed for the CLI / wrangler deploy path).
+# The dashboard path in README.md needs none of this.
+name = "ai-gateway"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# Per-IP rate limiting uses a KV namespace bound as RL. Create it with:
+#   npx wrangler kv namespace create RL
+# then paste the returned id below and uncomment.
+# [[kv_namespaces]]
+# binding = "RL"
+# id = "PASTE_KV_NAMESPACE_ID_HERE"
+
+# Secrets are NOT stored here. Set them with:
+#   npx wrangler secret put ANTHROPIC_API_KEY
+#   npx wrangler secret put CLIENT_TOKEN

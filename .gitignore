@@ -1,0 +1,10 @@
+# Secrets — never commit
+.dev.vars
+.env
+.env.*
+
+# Tooling
+node_modules/
+.wrangler/
+dist/
+.DS_Store
