@@ -5,3 +5,4 @@
 # Subdirectories
 
 * src/ - The Worker source code.
+* test/ - Local test for the Worker (`npm test`, mocked upstream).
