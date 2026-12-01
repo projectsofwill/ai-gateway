@@ -5,7 +5,8 @@
   "description": "One small Cloudflare Worker that proxies Anthropic for Will's static front-ends. Build once, use many.",
   "scripts": {
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy"
+    "deploy": "wrangler deploy",
+    "test": "node test/gateway.test.mjs"
   },
   "devDependencies": {
     "wrangler": "^3.80.0"
